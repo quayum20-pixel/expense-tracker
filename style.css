@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.balance, .income-expense, form, h3 {
+    margin-top: 20px;
+}
+
+.income-expense {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    background: #f1f1f1;
+    width: 45%;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.money {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.plus {
+    color: green;
+}
+
+.minus {
+    color: red;
+}
+
+.list {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.list li {
+    background: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    border-right: 5px solid;
+}
+
+.list li.plus {
+    border-color: green;
+}
+
+.list li.minus {
+    border-color: red;
+}
+
+.delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    border: none;
+    background: red;
+    color: white;
+    padding: 5px 7px;
+    border-radius: 3px;
+    cursor: pointer;
+}
